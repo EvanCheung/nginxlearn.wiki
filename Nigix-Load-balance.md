@@ -88,3 +88,9 @@ upstream bakend{ #定义负载均衡设备的Ip及设备状态
       server 10.0.0.11:6060; 
       server 10.0.0.11:7070 backup; 
 }
+
+
+
+
+rewrite abc.com www.abc.com
+仅仅是将abc.com 的访问转换到www.abc.com地址
